@@ -1,7 +1,15 @@
-# Manufacturing Operations Data Quality & Performance Monitoring Platform
+# Data Quality & Reporting Operations Monitoring Platform
 
-Operational Excellence case study demonstrating how raw operational records can be transformed into trusted datasets and decision-support dashboards through automated data-quality controls, KPI analytics, and monitoring workflows.
+This project demonstrates how operational reporting data can be transformed into trusted reporting datasets through automated data-quality validation, governance controls, KPI monitoring, and reporting workflows.
 
+Demonstrated capabilities:
+
+- Data quality and integrity checks
+- Reporting dataset preparation
+- KPI reporting and monitoring
+- Data validation and exception handling
+- SQL-based reporting workflows
+- Operational support analytics
 
 ## Table of Contents
 
@@ -30,17 +38,18 @@ Operational Excellence case study demonstrating how raw operational records can 
 
 ## Overview
 
-This project simulates a digitalized manufacturing shift-log process and demonstrates an end-to-end data engineering workflow for operational analytics.
 
-The workflow ingests manually collected production records, applies automated validation and quality controls, transforms the data into analytics-ready datasets, and delivers KPI dashboards for performance monitoring, root-cause analysis, and continuous improvement.
+This project simulates a digitalized manufacturing shift-log process as an example of an operational reporting workflow based on manually collected business records.
+
+It demonstrates how operational data can be transformed into trusted reporting datasets through automated data-quality validation, governance controls, KPI monitoring, and reporting workflows.
 
 Key focus areas include:
 
-- Data quality validation and governance
-- Reproducible data pipelines
-- KPI generation and monitoring
-- Interactive dashboards and drill-down analytics
-- Decision-support reporting
+- Data quality validation and integrity controls
+- Reporting data governance
+- KPI monitoring and operational reporting
+- Data consistency and exception handling
+- Decision-support dashboards
 
 Tech Stack:
 
